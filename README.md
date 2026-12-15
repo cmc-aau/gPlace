@@ -15,18 +15,18 @@
   <a href="https://pepy.tech/projects/gtdb-gplace"><img alt="PyPI downloads" src="https://img.shields.io/pepy/dt/gtdb-gplace?label=PyPI%20downloads"></a>
 </p>
 
-> [!WARNING]
-> **Work in progress.** gPlace is still being tested. Before relying on its results, compare them with pplacer's on some of your own data (`gplace compare`), and please report problems on the [issue tracker](https://github.com/cmc-aau/gPlace/issues).
+> [!NOTE]
+> gPlace is in active development, and all feedback is welcome on the [issue tracker](https://github.com/cmc-aau/gPlace/issues).
 
 **gPlace** is a drop-in replacement for [pplacer](https://github.com/matsen/pplacer). It places aligned sequences on a fixed reference tree and gives identical results to pplacer (v1.1-alpha19) using a fraction of its memory and time. It replicates pplacer's command line interface so simply replace `pplacer` with `gplace place`.
 
 ## Documentation
 
-**https://cmc-aau.github.io/gPlace/**: [installing gPlace](https://cmc-aau.github.io/gPlace/installing/index.html), the [quick start](https://cmc-aau.github.io/gPlace/quickstart.html), the commands, memory limits and large trees, models, validation, and how gPlace works.
+The documentation is at **[cmc-aau.github.io/gPlace](https://cmc-aau.github.io/gPlace/)**. Good places to start are [Installing gPlace](https://cmc-aau.github.io/gPlace/installing/index.html) and the [Quick start](https://cmc-aau.github.io/gPlace/quickstart.html).
 
 ## Citing
 
-If you use gPlace, please cite pplacer, and the source of your reference tree (for example GTDB); see the documentation's [References](https://cmc-aau.github.io/gPlace/references.html) page.
+If you use gPlace, please cite the [gPlace preprint](https://doi.org/10.64898/2026.11.23.768714) and pplacer; see the documentation's [References](https://cmc-aau.github.io/gPlace/references.html) page.
 
 ## License
 

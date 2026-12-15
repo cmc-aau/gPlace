@@ -6,16 +6,15 @@ References
 Citing
 ------
 
-gPlace reproduces pplacer's placements. If you use gPlace, please cite **pplacer**, and the source
-of your reference tree, for example **GTDB**:
+If you use gPlace, please cite the **gPlace preprint**, and **pplacer**, whose placements gPlace
+reproduces:
 
 .. list-table::
    :widths: 100
    :header-rows: 0
 
+   * - Chaumeil PA, Parks DH. 2026. gPlace: fast, memory-bounded phylogenetic placement with results identical to pplacer. *bioRxiv*. https://doi.org/10.64898/2026.11.23.768714
    * - Matsen FA, Kodner RB, Armbrust EV. 2010. pplacer: linear time maximum-likelihood and Bayesian phylogenetic placement of sequences onto a fixed reference tree. *BMC Bioinformatics*, 11:538. https://doi.org/10.1186/1471-2105-11-538
-   * - Parks DH, et al. 2022. GTDB: an ongoing census of bacterial and archaeal diversity through a phylogenetically consistent, rank normalized and complete genome-based taxonomy. *Nucleic Acids Research*, 50:D785–D794. https://doi.org/10.1093/nar/gkab776
-   * - Parks DH, et al. 2020. A complete domain-to-species taxonomy for Bacteria and Archaea. *Nature Biotechnology*, 38:1079–1086. https://doi.org/10.1038/s41587-020-0501-8
 
 
 Software gPlace builds on

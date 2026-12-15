@@ -1,0 +1,65 @@
+cff-version: 1.2.0
+message: >-
+  If you use gPlace, please cite the gPlace preprint below. gPlace reproduces pplacer's placements,
+  so please also cite pplacer (see references).
+type: software
+title: gPlace
+abstract: >-
+  Exact, memory-bounded replacement for pplacer: the same phylogenetic placements with a fraction
+  of the memory and time.
+authors:
+  - family-names: Chaumeil
+    given-names: Pierre-Alain
+    orcid: "https://orcid.org/0000-0003-0426-8445"
+    affiliation: >-
+      Center for Microbial Communities, Department of Chemistry and Bioscience, Aalborg University,
+      Denmark; Australian Centre for Ecogenomics, School of Chemistry and Molecular Biosciences,
+      The University of Queensland, Brisbane, Queensland, Australia
+  - family-names: Parks
+    given-names: Donovan H.
+    orcid: "https://orcid.org/0000-0001-6662-9010"
+    affiliation: >-
+      Center for Microbial Communities, Department of Chemistry and Bioscience, Aalborg University,
+      Denmark; Australian Centre for Ecogenomics, School of Chemistry and Molecular Biosciences,
+      The University of Queensland, Brisbane, Queensland, Australia
+repository-code: "https://github.com/cmc-aau/gPlace"
+url: "https://cmc-aau.github.io/gPlace/"
+license: GPL-3.0-only
+keywords:
+  - phylogenetic placement
+  - pplacer
+  - phylogenetics
+  - bioinformatics
+preferred-citation:
+  type: article
+  title: "gPlace: fast, memory-bounded phylogenetic placement with results identical to pplacer"
+  authors:
+    - family-names: Chaumeil
+      given-names: Pierre-Alain
+      orcid: "https://orcid.org/0000-0003-0426-8445"
+    - family-names: Parks
+      given-names: Donovan H.
+      orcid: "https://orcid.org/0000-0001-6662-9010"
+  journal: bioRxiv
+  status: preprint
+  year: 2026
+  month: 11
+  doi: 10.64898/2026.11.23.768714
+  url: "https://www.biorxiv.org/content/10.64898/2026.11.23.768714v1"
+references:
+  - type: article
+    title: >-
+      pplacer: linear time maximum-likelihood and Bayesian phylogenetic placement of sequences
+      onto a fixed reference tree
+    authors:
+      - family-names: Matsen
+        given-names: Frederick A.
+      - family-names: Kodner
+        given-names: Robin B.
+      - family-names: Armbrust
+        given-names: E. Virginia
+    journal: BMC Bioinformatics
+    year: 2010
+    volume: 11
+    start: 538
+    doi: 10.1186/1471-2105-11-538

@@ -9,8 +9,9 @@ pplacer supports and pplacer's options. This page gives the details.
 
 .. note::
 
-   gPlace is a work in progress. The checks below cover the data sets listed on this page; gPlace
-   has not yet been tested widely beyond them.
+   The checks below cover the data sets listed on this page. If gPlace's output ever differs from
+   pplacer's on your data, please report it on the
+   `issue tracker <https://github.com/cmc-aau/gPlace/issues>`_.
 
 gPlace was validated on 127,343 GlobDB r226 bacterial genomes, each placed on one of the 8 GTDB
 R226 bacterial class-level reference trees, by comparing gPlace's jplace files with those written

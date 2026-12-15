@@ -7,9 +7,8 @@ gives **exactly the same result as pplacer**, while needing far less memory and 
 
 .. note::
 
-   **Work in progress.** gPlace is still being tested. Before you use its results in published
-   work, compare them with pplacer's on some of your own genomes (:ref:`commands/compare`), and
-   please report problems on the `issue tracker <https://github.com/cmc-aau/gPlace/issues>`_.
+   gPlace is in active development, and all feedback is welcome on the
+   `issue tracker <https://github.com/cmc-aau/gPlace/issues>`_.
 
 
 Why gPlace?
@@ -46,8 +45,8 @@ once, and comparing with pplacer.
 Citing
 ======
 
-gPlace reproduces pplacer's placements. If you use gPlace, please cite **pplacer**, and the
-source of your reference tree, for example **GTDB** (see :ref:`references`).
+If you use gPlace, please cite the **gPlace preprint**, and **pplacer**, whose placements gPlace
+reproduces (see :ref:`references`).
 
 gPlace is open source, released under the
 `GNU General Public License (Version 3) <https://www.gnu.org/licenses/gpl-3.0.en.html>`_.
